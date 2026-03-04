@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>暖心 Hello World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="image-container">
+            <div id="dynamic-emoji">🌟</div>
+        </div>
+        
+        <h1 id="greeting">Hello World</h1>
+        <p id="subtext">正在為您加載溫暖...</p>
+        
+        <div class="controls">
+            <select id="lang-select">
+                <option value="en">English</option>
+                <option value="zh">繁體中文</option>
+                <option value="ja">日本語</option>
+                <option value="fr">Français</option>
+            </select>
+            <button id="theme-btn">切換心情</button>
+        </div>
+        
+        <div id="status-bar">
+            系統時間: <span id="clock">00:00:00</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

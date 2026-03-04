@@ -1,0 +1,72 @@
+:root {
+    --bg-warm: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
+    --text-color: #5d5d5d;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg-warm);
+    transition: background 1s ease;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 3rem;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    animation: fadeIn 1.5s ease-out;
+}
+
+#dynamic-emoji {
+    font-size: 80px;
+    margin-bottom: 20px;
+    display: inline-block;
+    animation: floating 3s ease-in-out infinite;
+}
+
+h1 {
+    color: var(--text-color);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.controls {
+    margin-top: 2rem;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+select, button {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    background: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* 動畫定義 */
+@keyframes floating {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(5deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
